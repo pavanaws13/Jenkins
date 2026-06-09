@@ -118,7 +118,7 @@ find / -name settings.xml
    <server>
       <id>nexus</id>
       <username>admin</username>
-      <password>password</password>
+      <password>P@vanr13</password>
     </server>
 
 
